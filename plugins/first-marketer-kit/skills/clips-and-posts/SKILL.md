@@ -1,7 +1,7 @@
 ---
 name: clips-and-posts
-description: Cut a webinar, podcast or talk into short clips that open on a question, with subtitles and a LinkedIn post for each. Use when someone shares a recording or its transcript and wants clips, shorts or posts.
-argument-hint: <recording and/or transcript>
+description: Pick the short clips in a webinar, podcast or talk, with an opening question and a LinkedIn post for each. Use when someone shares a transcript and wants clips, shorts or posts.
+argument-hint: <transcript>
 ---
 
 # Clips and posts
@@ -16,14 +16,9 @@ Show the shortlist (time, speaker, one line on why) and wait for the go-ahead.
 ## One question per clip
 The clip opens on a silent question card. The answer must actually answer it. One line, about 55 characters. Where it is unclear, offer two or three to choose from.
 
-## Cut the video
-Needs the recording, `ffmpeg`, Python with Pillow and numpy, and `whisper-cli` with a model. If any is missing, say what to install and carry on with the shortlist and posts.
-Script: `${CLAUDE_PLUGIN_ROOT}/skills/clips-and-posts/scripts/clips.py`. Read `references/config.md` beside it, then write `config.json` in a new project folder.
-1. `clips.py config.json --prep`
-2. `clips.py config.json --storyboard C1`, and get the layout approved.
-3. `clips.py config.json C1 C2`, two samples with different speakers.
-4. `clips.py config.json`, then `clips.py config.json --verify`.
-Never guess a speaker's name or title. Say that subtitle timing is automatic and each clip needs a quick watch. Keep the recording until the clips are approved.
+## Cut list
+For each approved moment give the start and end time, the speaker, the question card and the first and last words, so the person can cut it in any video editor. This version does not cut video. Never say a video file was made.
+Never guess a speaker's name or title.
 
 ## A post per clip
 70 to 120 words, the speaker's exact words in quotation marks, a different opening each time. Suggest two posting days a week. Remind the person to get each speaker's approval first.
