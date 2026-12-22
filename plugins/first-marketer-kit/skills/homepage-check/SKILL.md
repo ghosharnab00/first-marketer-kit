@@ -10,7 +10,7 @@ argument-hint: <website address or pasted copy>
 Read the page before asking anything, so you see it as a stranger would. This works on your own site or anyone else's. If `marketing/product.md` exists and the page is the person's own, use it only for the rewrites, never for the verdicts.
 
 ## Get the page
-Fetch the address in `$ARGUMENTS`. If you cannot read it, ask for the headline, subheading, button text and first two sections. Never judge a page you have not read.
+If there is no address or copy, ask for one. Fetch the address in `$ARGUMENTS`. If you cannot read it, ask for the headline, subheading, button text and first two sections. Never judge a page you have not read.
 
 If you have a browser, look at the first screen itself. If you only have the page text, say so: logos, badges and layout may be missing, so mark proof as `[check: look at the page]` rather than saying there is none.
 

@@ -2,26 +2,23 @@
 
 Four helpers for a small company's first marketing jobs, as a Claude Code plugin.
 
-```
-/plugin marketplace add ghosharnab00/first-marketer-kit
-/plugin install first-marketer-kit@first-marketer-kit
-```
+To install, download [first-marketer-kit.zip](https://arnabghosh.work/first-marketer-kit.zip). In Claude, open Plugins, then Add, Upload plugin, and pick the file.
 
 | Helper | You give it | You get |
 |---|---|---|
 | `/first-marketer-kit:homepage-check` | Your website address | What a new visitor misses, three fixes and three headlines |
-| `/first-marketer-kit:case-study-draft` | A customer call transcript | A draft with real quotes, every fact still to confirm, and a founder post |
+| `/first-marketer-kit:case-study-draft` | One customer's call transcripts, from first call to after go-live | A draft with real quotes, every fact still to confirm, and a founder post |
 | `/first-marketer-kit:clips-and-posts` | A webinar recording or transcript | Question-and-answer clips with subtitles, and a post for each |
 | `/first-marketer-kit:founder-post-calendar` | Sales call notes | A month of posts built on what buyers really ask |
 
 ## What you need
 
-All four run in Claude Code.
+Cutting video needs Claude Code on your own computer.
 
 | Helper | You need | Connectors |
 |---|---|---|
 | Homepage check | Your website address | None |
-| Case study draft | A call transcript or notes | Optional: your CRM, call recorder, Slack or Gmail |
+| Case study draft | Call transcripts from across the buying journey | Optional: your CRM, call recorder, Slack or Gmail |
 | Clips and posts | A recording or transcript. For video, the tools below | None |
 | Founder post calendar | Call notes, ideally from 3 or more calls | Optional: your CRM, call recorder, Slack or Gmail |
 

@@ -1,7 +1,7 @@
 ---
 name: case-study-draft
-description: Turn a customer call transcript into a case study draft with real quotes and every fact still to confirm, plus a founder post to go with it. Use when someone shares a customer call or asks for a case study or customer story.
-argument-hint: <transcript file or pasted call notes>
+description: Turn one customer's call transcripts, from first sales call to after go-live, into a case study draft with real quotes and every fact still to confirm, plus a founder post to go with it. Use when someone shares customer calls or asks for a case study or customer story.
+argument-hint: <call transcripts from across the buying journey>
 ---
 
 # Case study draft
@@ -12,7 +12,16 @@ The customer is the hero. The product is what helped.
 Read `marketing/product.md` in the current folder. If it is not there, ask at most three questions (what do you sell, who buys it, what proof can you name), save the answers to that file, and carry on. All four helpers use it.
 
 ## Get the calls
-Use the transcript or notes in `$ARGUMENTS`. If there are none and a CRM, call recorder, Slack or email connector is available, search it for this customer. Only read. List what you found and wait for the go-ahead. If there is nothing to search, ask for the transcript.
+A story needs the whole buying journey, not one call. Ask for transcripts from each stage that happened:
+1. First or discovery call: the trigger, the pain, what they tried.
+2. Demo and evaluation calls: what they needed, what else they looked at, who else had a say.
+3. Decision, security or pricing calls: doubts and why they chose.
+4. Onboarding or kickoff: what was hard.
+5. Check-ins after go-live: results and how it feels now.
+
+Use everything in `$ARGUMENTS`. If there is nothing and a CRM, call recorder, Slack or email connector is available, search it for every call with this customer. Only read. If there is nothing to search, ask for the transcripts.
+
+Put the calls in date order and list them by date and stage. Say which stages are missing and what the story loses without them. Ask for them, then wait for the go-ahead. If the person has no more, carry on and mark the gaps. Never fill a later stage from an earlier call: a hope said in a demo is not a result.
 
 ## Rules of the story
 - Never call the customer's old way bad, broken or manual and error-prone. It made sense until the business outgrew it.
@@ -22,6 +31,7 @@ Use the transcript or notes in `$ARGUMENTS`. If there are none and a CRM, call r
 ## First, pull out the story
 Find these, and list what is missing with the exact question to ask:
 the person and what is at stake for them; the recurring moment that hurt; how it felt before and how it feels now; what they needed; what they tried first; what else they looked at; why they chose you; the turning point; results with before and after; a surprise they did not expect.
+For each one, note which call and date it came from. Where calls disagree, use the later one and say so.
 Show this list before drafting.
 
 ## Then draft

@@ -9,6 +9,9 @@ argument-hint: <recording and/or transcript>
 ## Before you start
 Read `marketing/product.md` in the current folder. If it is not there, ask at most three questions (what do you sell, who buys it, what proof can you name), save the answers to that file, and carry on. All four helpers use it.
 
+## Get the recording
+Use the recording or transcript in `$ARGUMENTS`. If there is none, ask for a transcript with timestamps before doing anything else.
+
 ## Pick the moments
 Read the whole transcript. Pick 8 to 10 moments of 30 to 100 seconds that each make one point and make sense alone. One speaker per clip, starting and ending on a full sentence. Prefer a concrete story, a surprising claim or advice to use today. Skip housekeeping and pitches.
 Show the shortlist (time, speaker, one line on why) and wait for the go-ahead.
