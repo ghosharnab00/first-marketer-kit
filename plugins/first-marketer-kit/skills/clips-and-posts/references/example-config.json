@@ -1,0 +1,30 @@
+{
+  "source": "/path/to/recording.mp4",
+  "transcript": "/path/to/recording.vtt",
+  "brand": {
+    "name": "Your company",
+    "label": "THE QUESTION"
+  },
+  "speakers": {
+    "host": {
+      "name": "Speaker Name",
+      "title": "Role, Company",
+      "crop": null
+    }
+  },
+  "clips": [
+    {
+      "id": "C1",
+      "slug": "start-with-the-buyer",
+      "speaker": "host",
+      "question": "Where should a first marketer start?",
+      "parts": [
+        {
+          "first": "start with the buyer",
+          "last": "before you write anything",
+          "near": 120.0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "first-marketer-kit",
+  "version": "0.3.0",
+  "description": "Four AI helpers for a company's first marketing jobs: homepage check, case study draft, clips and posts, founder post calendar.",
+  "author": {
+    "name": "Arnab Ghosh"
+  },
+  "license": "MIT",
+  "homepage": "https://ghosharnab00.github.io/arnab-portfolio/"
+}

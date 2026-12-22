@@ -1,0 +1,14 @@
+{
+  "name": "first-marketer-kit",
+  "description": "Four AI helpers for a company's first marketing jobs: homepage check, case study draft, clips and posts, founder post calendar.",
+  "owner": {
+    "name": "Arnab Ghosh"
+  },
+  "plugins": [
+    {
+      "name": "first-marketer-kit",
+      "source": "./plugins/first-marketer-kit",
+      "description": "Four AI helpers for a company's first marketing jobs: homepage check, case study draft, clips and posts, founder post calendar."
+    }
+  ]
+}
